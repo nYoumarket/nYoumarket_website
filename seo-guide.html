@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Complete SEO Guide for 2025 — nYouMarket</title>
+    <meta
+      name="description"
+      content="The 7-chapter SEO guide for entrepreneurs and marketers. From keyword research basics to advanced technical SEO — updated for 2025 with AI search considerations."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="canonical" href="https://nyoumarket.com/seo-guide.html" />
+    <!-- JSON-LD: Article + BreadcrumbList -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://nyoumarket.com/seo-guide.html#article",
+            "url": "https://nyoumarket.com/seo-guide.html",
+            "headline": "The Complete SEO Guide for 2025",
+            "description": "The 7-chapter SEO guide for entrepreneurs and marketers. From keyword research basics to advanced technical SEO — updated for 2025 with AI search considerations.",
+            "datePublished": "2024-01-15",
+            "dateModified": "2025-03-01",
+            "author": { "@type": "Person", "name": "Arjun Mehta" },
+            "publisher": {
+              "@type": "Organization",
+              "name": "nYouMarket",
+              "url": "https://nyoumarket.com"
+            },
+            "inLanguage": "en",
+            "articleBody": "SEO (Search Engine Optimisation) is the practice of improving your website so it appears higher in search results. This guide covers keyword research, on-page SEO, technical SEO, link building, content strategy, and AI search.",
+            "about": [
+              { "@type": "Thing", "name": "SEO" },
+              { "@type": "Thing", "name": "Keyword Research" },
+              { "@type": "Thing", "name": "Technical SEO" }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://nyoumarket.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://nyoumarket.com/guide.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "SEO Guide",
+                "item": "https://nyoumarket.com/seo-guide.html"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <style>
+      /* ── Guide hero (dark) ── */
+      .guide-hero {
+        background: var(--ink);
+        padding: 64px 0 56px;
+        position: relative;
+        overflow: hidden;
+      }
+      .guide-hero::before {
+        content: "";
+        position: absolute;
+        top: -80px;
+        right: -80px;
+        width: 400px;
+        height: 400px;
+        border-radius: 50%;
+        background: rgba(0, 56, 255, 0.12);
+        pointer-events: none;
+      }
+      .guide-hero::after {
+        content: "";
+        position: absolute;
+        bottom: -60px;
+        left: 5%;
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        background: rgba(255, 61, 30, 0.05);
+        pointer-events: none;
+      }
+      .guide-hero-inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        padding: 0 var(--space-6);
+        position: relative;
+      }
+      .guide-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.45);
+        margin-bottom: 16px;
+      }
+      .guide-eyebrow::before {
+        content: "";
+        width: 20px;
+        height: 2px;
+        background: var(--primary);
+        border-radius: 1px;
+      }
+      .guide-h1 {
+        font-family: var(--font-serif);
+        font-size: clamp(28px, 4.5vw, 48px);
+        font-weight: 400;
+        line-height: 1.1;
+        color: #fff;
+        letter-spacing: -0.025em;
+        margin-bottom: 18px;
+        max-width: 660px;
+      }
+      .guide-h1 em {
+        font-style: italic;
+        color: #7da6f5;
+      }
+      .guide-sub {
+        font-size: 15px;
+        color: rgba(255, 255, 255, 0.55);
+        line-height: 1.65;
+        max-width: 580px;
+        margin-bottom: 28px;
+      }
+      .guide-meta-row {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        flex-wrap: wrap;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        margin-top: 28px;
+      }
+      .guide-meta-item {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.4);
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .guide-meta-item strong {
+        color: rgba(255, 255, 255, 0.7);
+      }
+      .guide-progress-wrap {
+        margin-top: 20px;
+      }
+      .guide-progress-label {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.3);
+        margin-bottom: 8px;
+      }
+      .guide-progress-bar {
+        height: 4px;
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 2px;
+        max-width: 300px;
+      }
+      .guide-progress-fill {
+        height: 100%;
+        width: 14%;
+        background: var(--primary);
+        border-radius: 2px;
+        transition: width 1s var(--ease-out);
+      }
+
+      /* ── Guide layout ── */
+      .guide-layout {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 260px 1fr;
+        min-height: 80vh;
+      }
+
+      /* Left: chapter nav */
+      .guide-nav-col {
+        padding: 36px 20px 36px 24px;
+        border-right: 1px solid var(--paper-3);
+        position: sticky;
+        top: var(--nav-h);
+        max-height: calc(100vh - var(--nav-h));
+        overflow-y: auto;
+        align-self: start;
+        background: var(--paper-2);
+      }
+      .guide-nav-heading {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--ink-5);
+        margin-bottom: 16px;
+      }
+      .guide-nav-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px 12px;
+        border-radius: var(--r);
+        cursor: pointer;
+        margin-bottom: 3px;
+        transition: all 0.15s;
+        border: 1px solid transparent;
+        text-decoration: none;
+      }
+      .guide-nav-item:hover {
+        background: var(--paper);
+        border-color: var(--paper-3);
+      }
+      .guide-nav-item.active {
+        background: var(--primary-3);
+        border-color: rgba(0, 56, 255, 0.2);
+      }
+      .guide-nav-num {
+        font-size: 10px;
+        font-weight: 700;
+        color: var(--ink-5);
+        width: 18px;
+        flex-shrink: 0;
+        margin-top: 1px;
+      }
+      .guide-nav-item.active .guide-nav-num {
+        color: var(--primary);
+      }
+      .guide-nav-text {
+        font-size: 12.5px;
+        color: var(--ink-3);
+        line-height: 1.4;
+        font-weight: 500;
+      }
+      .guide-nav-item.active .guide-nav-text {
+        color: var(--primary);
+      }
+      .guide-nav-sub {
+        font-size: 11px;
+        color: var(--ink-5);
+        margin-top: 2px;
+      }
+      .guide-nav-done {
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: var(--green-bg);
+        border: 1.5px solid var(--green);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 8px;
+        color: var(--green);
+        flex-shrink: 0;
+        margin-left: auto;
+        margin-top: 2px;
+      }
+      .guide-nav-promo {
+        margin-top: 24px;
+        padding: 16px;
+        background: var(--ink);
+        border-radius: var(--r-md);
+        color: #fff;
+      }
+      .guide-nav-promo-title {
+        font-size: 12.5px;
+        font-weight: 700;
+        margin-bottom: 6px;
+      }
+      .guide-nav-promo-sub {
+        font-size: 11px;
+        color: rgba(255, 255, 255, 0.5);
+        line-height: 1.5;
+        margin-bottom: 12px;
+      }
+
+      /* Right: guide body */
+      .guide-body-col {
+        padding: 44px 56px;
+      }
+      .guide-chapter-tag {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--primary);
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .guide-chapter-tag::before {
+        content: "";
+        width: 14px;
+        height: 2px;
+        background: currentColor;
+        border-radius: 1px;
+      }
+      .guide-chapter-h2 {
+        font-family: var(--font-serif);
+        font-size: clamp(22px, 3vw, 30px);
+        font-weight: 400;
+        font-style: italic;
+        color: var(--ink);
+        line-height: 1.2;
+        margin-bottom: 16px;
+        letter-spacing: -0.02em;
+      }
+      .guide-chapter-intro {
+        font-size: 14.5px;
+        color: var(--ink-2);
+        line-height: 1.75;
+        margin-bottom: 24px;
+        padding: 18px 22px;
+        background: var(--primary-3);
+        border-left: 3px solid var(--primary);
+        border-radius: 0 var(--r) var(--r) 0;
+      }
+      .guide-chapter-p {
+        font-size: 14px;
+        color: var(--ink-3);
+        line-height: 1.8;
+        margin-bottom: 16px;
+      }
+
+      /* Key takeaways */
+      .takeaway-box {
+        background: var(--green-bg);
+        border: 1.5px solid #b6e8cc;
+        border-radius: var(--r-md);
+        padding: 22px 24px;
+        margin: 28px 0;
+      }
+      .takeaway-title {
+        font-size: 10.5px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--green);
+        margin-bottom: 14px;
+      }
+      .takeaway-item {
+        font-size: 13.5px;
+        color: var(--ink-2);
+        line-height: 1.6;
+        padding: 8px 0;
+        border-bottom: 1px solid rgba(26, 107, 60, 0.08);
+        display: flex;
+        gap: 10px;
+      }
+      .takeaway-item:last-child {
+        border-bottom: none;
+      }
+      .takeaway-item::before {
+        content: "✓";
+        color: var(--green);
+        font-weight: 700;
+        flex-shrink: 0;
+      }
+
+      /* Chapter cards */
+      .chapter-cards-title {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--ink);
+        margin: 28px 0 14px;
+      }
+      .chapter-card {
+        border: 1.5px solid var(--paper-3);
+        border-radius: var(--r-md);
+        padding: 20px 22px;
+        margin-bottom: 12px;
+        cursor: pointer;
+        transition: all 0.15s;
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+        background: var(--paper);
+        text-decoration: none;
+      }
+      .chapter-card:hover {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px var(--primary-3);
+      }
+      .chapter-card-num {
+        font-family: var(--font-serif);
+        font-size: 24px;
+        font-style: italic;
+        color: var(--paper-4);
+        flex-shrink: 0;
+        width: 32px;
+        line-height: 1;
+        margin-top: 2px;
+      }
+      .chapter-card-body {
+        flex: 1;
+      }
+      .chapter-card-tag {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--primary);
+        margin-bottom: 5px;
+      }
+      .chapter-card-title {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--ink);
+        line-height: 1.35;
+        margin-bottom: 6px;
+      }
+      .chapter-card-desc {
+        font-size: 12.5px;
+        color: var(--ink-4);
+        line-height: 1.5;
+      }
+      .chapter-card-meta {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-top: 10px;
+      }
+      .chapter-card-read {
+        font-size: 11px;
+        color: var(--ink-5);
+      }
+      .chapter-card-arrow {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--primary);
+        margin-left: auto;
+        flex-shrink: 0;
+      }
+
+      /* Chapter bottom nav */
+      .chapter-nav-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 22px 0;
+        margin-top: 36px;
+        border-top: 1px solid var(--paper-3);
+      }
+      .chapter-nav-label {
+        font-size: 10.5px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--ink-5);
+        margin-bottom: 5px;
+      }
+      .chapter-nav-title {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--primary);
+        cursor: pointer;
+      }
+      .chapter-nav-title:hover {
+        text-decoration: underline;
+      }
+
+      @media (max-width: 900px) {
+        .guide-layout {
+          grid-template-columns: 1fr;
+        }
+        .guide-nav-col {
+          position: static;
+          max-height: none;
+        }
+        .guide-body-col {
+          padding: 28px 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="progress-bar" id="reading-progress"></div>
+
+    <!-- NAV -->
+    <nav class="site-nav" id="site-nav">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo"
+          >n<span>You</span>Market<span class="logo-sub"
+            >AI Marketing Platform</span
+          ></a
+        >
+        <div class="nav-links">
+          <a href="blog.html" class="nav-link">Blog</a>
+          <a href="guide.html" class="nav-link active">Guides</a>
+          <a href="tools.html" class="nav-link">Tools</a>
+          <a href="category.html" class="nav-link">Categories</a>
+          <a href="resources.html" class="nav-link">Resources</a>
+        </div>
+        <div class="nav-right">
+          <a href="#" class="btn btn-outline btn-sm nav-sign-in">Sign in</a>
+          <a href="index.html#newsletter" class="btn btn-primary btn-sm"
+            >Free Newsletter</a
+          >
+          <button class="nav-toggle" id="nav-toggle">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-mobile" id="nav-mobile">
+      <a href="blog.html" class="nav-mobile-link">Blog</a>
+      <a href="tools.html" class="nav-mobile-link">Tools</a>
+      <a href="resources.html" class="nav-mobile-link">Resources</a>
+      <div class="nav-mobile-actions">
+        <a
+          href="#"
+          class="btn btn-outline btn-sm"
+          style="flex: 1; justify-content: center"
+          >Sign in</a
+        >
+        <a
+          href="index.html#newsletter"
+          class="btn btn-primary btn-sm"
+          style="flex: 1; justify-content: center"
+          >Newsletter</a
+        >
+      </div>
+    </div>
+
+    <!-- GUIDE HERO -->
+    <section class="guide-hero">
+      <div class="guide-hero-inner">
+        <div class="breadcrumb" style="margin-bottom: 16px">
+          <a href="index.html" style="color: rgba(255, 255, 255, 0.4)">Home</a>
+          <span class="breadcrumb-sep" style="color: rgba(255, 255, 255, 0.2)"
+            >›</span
+          >
+          <a href="guide.html" style="color: rgba(255, 255, 255, 0.4)"
+            >Guides</a
+          >
+          <span class="breadcrumb-sep" style="color: rgba(255, 255, 255, 0.2)"
+            >›</span
+          >
+          <span style="color: rgba(255, 255, 255, 0.55)">SEO Guide</span>
+        </div>
+        <div class="guide-eyebrow">Ultimate Guide · 7 Chapters</div>
+        <h1 class="guide-h1">The Complete SEO Guide for <em>2025</em></h1>
+        <p class="guide-sub">
+          Everything you need to grow organic traffic — from understanding how
+          Google works to building a full AI-powered SEO system. Written for
+          marketers, not developers.
+        </p>
+        <div class="guide-meta-row">
+          <div class="guide-meta-item">
+            📅 Updated <strong>March 2025</strong>
+          </div>
+          <div class="guide-meta-item">
+            ⏱ <strong>90 min</strong> total reading time
+          </div>
+          <div class="guide-meta-item">✍️ By <strong>Arjun Mehta</strong></div>
+          <div class="guide-meta-item">
+            👁 <strong>42,100</strong> reads this month
+          </div>
+        </div>
+        <div class="guide-progress-wrap">
+          <div class="guide-progress-label">Your progress: Chapter 1 of 7</div>
+          <div class="guide-progress-bar">
+            <div class="guide-progress-fill" id="guide-progress-fill"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GUIDE BODY -->
+    <div class="guide-layout" id="guide-wrap">
+      <!-- Chapter nav -->
+      <aside class="guide-nav-col">
+        <div class="guide-nav-heading">Chapters</div>
+
+        <a
+          href="#ch1"
+          class="guide-nav-item active"
+          onclick="setChapter(1, this)"
+        >
+          <div class="guide-nav-num">01</div>
+          <div>
+            <div class="guide-nav-text">What is SEO?</div>
+            <div class="guide-nav-sub">Foundations & mindset</div>
+          </div>
+        </a>
+        <a href="#ch2" class="guide-nav-item" onclick="setChapter(2, this)">
+          <div class="guide-nav-num">02</div>
+          <div>
+            <div class="guide-nav-text">Keyword Research</div>
+            <div class="guide-nav-sub">Finding the right terms</div>
+          </div>
+          <div class="guide-nav-done">✓</div>
+        </a>
+        <a href="#ch3" class="guide-nav-item" onclick="setChapter(3, this)">
+          <div class="guide-nav-num">03</div>
+          <div>
+            <div class="guide-nav-text">On-Page SEO</div>
+            <div class="guide-nav-sub">Optimise every page</div>
+          </div>
+        </a>
+        <a href="#ch4" class="guide-nav-item" onclick="setChapter(4, this)">
+          <div class="guide-nav-num">04</div>
+          <div>
+            <div class="guide-nav-text">Technical SEO</div>
+            <div class="guide-nav-sub">Site health & speed</div>
+          </div>
+        </a>
+        <a href="#ch5" class="guide-nav-item" onclick="setChapter(5, this)">
+          <div class="guide-nav-num">05</div>
+          <div>
+            <div class="guide-nav-text">Link Building</div>
+            <div class="guide-nav-sub">Earn authority & trust</div>
+          </div>
+        </a>
+        <a href="#ch6" class="guide-nav-item" onclick="setChapter(6, this)">
+          <div class="guide-nav-num">06</div>
+          <div>
+            <div class="guide-nav-text">Content Strategy</div>
+            <div class="guide-nav-sub">Create what ranks</div>
+          </div>
+        </a>
+        <a href="#ch7" class="guide-nav-item" onclick="setChapter(7, this)">
+          <div class="guide-nav-num">07</div>
+          <div>
+            <div class="guide-nav-text">AI & the Future of SEO</div>
+            <div class="guide-nav-sub">SGE, ChatGPT, Perplexity</div>
+          </div>
+        </a>
+
+        <div class="guide-nav-promo">
+          <div class="guide-nav-promo-title">🔑 Free SEO Audit</div>
+          <div class="guide-nav-promo-sub">
+            Check your site's SEO health in 60 seconds. No login required.
+          </div>
+          <a
+            href="tools.html"
+            class="btn btn-white btn-sm"
+            style="background: #fff; color: var(--ink)"
+            >Run free audit →</a
+          >
+        </div>
+      </aside>
+
+      <!-- Chapter body -->
+      <main class="guide-body-col" id="ch1">
+        <div class="guide-chapter-tag">Chapter 1 of 7</div>
+        <h2 class="guide-chapter-h2">
+          What is SEO — and why does it matter for your business?
+        </h2>
+        <div class="guide-chapter-intro">
+          SEO (Search Engine Optimisation) is the practice of improving your
+          website so it appears higher in search results. When done well, it
+          brings a consistent stream of targeted, free traffic — without paying
+          for every click. For businesses with limited ad budgets, it's the
+          highest-ROI long-term channel.
+        </div>
+        <p class="guide-chapter-p">
+          Unlike paid ads that stop delivering the moment your budget runs out,
+          SEO compounds over time. A well-optimised page can rank and generate
+          traffic for years. For nYouMarket, SEO is the primary growth engine —
+          it's how we reach 50,000+ marketers every month without a paid
+          acquisition budget.
+        </p>
+        <p class="guide-chapter-p">
+          In 2025, SEO has become more complex with AI-powered search features
+          (Google SGE, Perplexity, ChatGPT search), but the fundamentals remain
+          constant: create content that genuinely helps people, build a
+          technically healthy website, and earn trust through quality links.
+        </p>
+
+        <div class="takeaway-box">
+          <div class="takeaway-title">✦ Chapter 1 Takeaways</div>
+          <div class="takeaway-item">
+            SEO = free, compounding organic traffic from search engines
+          </div>
+          <div class="takeaway-item">
+            The 3 pillars: technical health, relevant content, authoritative
+            links
+          </div>
+          <div class="takeaway-item">
+            Google's goal is to rank the most helpful, trustworthy content
+            (E-E-A-T)
+          </div>
+          <div class="takeaway-item">
+            Results typically begin showing at 3–6 months of consistent effort
+          </div>
+          <div class="takeaway-item">
+            AI search is changing behaviour — but helpful content still wins
+          </div>
+        </div>
+
+        <div class="chapter-cards-title">
+          Continue deeper — full chapter articles
+        </div>
+
+        <a href="article.html" class="chapter-card">
+          <div class="chapter-card-num">01</div>
+          <div class="chapter-card-body">
+            <div class="chapter-card-tag">SEO · Foundations</div>
+            <div class="chapter-card-title">
+              What is SEO? A Plain-English Guide for Beginners
+            </div>
+            <div class="chapter-card-desc">
+              Covers how search engines work, what ranking factors matter, and
+              how to set realistic expectations for your SEO timeline.
+            </div>
+            <div class="chapter-card-meta">
+              <span class="chapter-card-read">8 min read</span>
+              <span class="badge badge-green">Beginner</span>
+            </div>
+          </div>
+          <div class="chapter-card-arrow">Read →</div>
+        </a>
+
+        <a href="article.html" class="chapter-card">
+          <div class="chapter-card-num">02</div>
+          <div class="chapter-card-body">
+            <div class="chapter-card-tag">SEO · Keyword Research</div>
+            <div class="chapter-card-title">
+              How to Do Keyword Research: Step-by-Step Guide for 2025
+            </div>
+            <div class="chapter-card-desc">
+              Find the exact keywords your audience searches for, assess
+              difficulty and intent, and map them to your content plan.
+            </div>
+            <div class="chapter-card-meta">
+              <span class="chapter-card-read">14 min read</span>
+              <span class="badge badge-green">Beginner</span>
+            </div>
+          </div>
+          <div class="chapter-card-arrow">Read →</div>
+        </a>
+
+        <a href="article.html" class="chapter-card">
+          <div class="chapter-card-num">03</div>
+          <div class="chapter-card-body">
+            <div class="chapter-card-tag">SEO · Technical</div>
+            <div class="chapter-card-title">
+              Technical SEO Checklist: 47 Things to Fix on Your Site Today
+            </div>
+            <div class="chapter-card-desc">
+              The complete technical audit checklist — covering crawlability,
+              Core Web Vitals, schema, structured data, and mobile-first
+              indexing.
+            </div>
+            <div class="chapter-card-meta">
+              <span class="chapter-card-read">18 min read</span>
+              <span class="badge badge-red">Advanced</span>
+            </div>
+          </div>
+          <div class="chapter-card-arrow">Read →</div>
+        </a>
+
+        <a href="article.html" class="chapter-card">
+          <div class="chapter-card-num">04</div>
+          <div class="chapter-card-body">
+            <div class="chapter-card-tag">SEO · AI</div>
+            <div class="chapter-card-title">
+              SEO in the Age of AI: How to Rank with Google SGE and Beyond
+            </div>
+            <div class="chapter-card-desc">
+              How generative AI is changing search results, what it means for
+              your traffic, and how to adapt your content strategy for 2025.
+            </div>
+            <div class="chapter-card-meta">
+              <span class="chapter-card-read">12 min read</span>
+              <span class="badge badge-amber">Intermediate</span>
+            </div>
+          </div>
+          <div class="chapter-card-arrow">Read →</div>
+        </a>
+
+        <!-- Chapter nav bar -->
+        <div class="chapter-nav-bar">
+          <div>
+            <div class="chapter-nav-label">← Guide overview</div>
+            <div class="chapter-nav-title">All SEO Guides →</div>
+          </div>
+          <div style="text-align: right">
+            <div class="chapter-nav-label">Next chapter →</div>
+            <div class="chapter-nav-title">Keyword Research</div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-brand-name">n<span>You</span>Market</div>
+            <div class="footer-brand-tag">
+              "The new market starts with you."
+            </div>
+            <p class="footer-brand-desc">
+              The most trusted AI marketing platform for entrepreneurs. Updated
+              weekly.
+            </p>
+            <div class="footer-social">
+              <div class="footer-social-btn">𝕏</div>
+              <div class="footer-social-btn">in</div>
+              <div class="footer-social-btn">📧</div>
+            </div>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Guides</div>
+            <a href="guide.html" class="footer-link">SEO Complete Guide</a>
+            <a href="guide.html" class="footer-link">Email Marketing Guide</a>
+            <a href="guide.html" class="footer-link">Paid Ads Guide</a>
+            <a href="guide.html" class="footer-link">AI Marketing Guide</a>
+            <a href="guide.html" class="footer-link">Content Strategy Guide</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Free Tools</div>
+            <a href="tools.html" class="footer-link">ROI Calculator</a>
+            <a href="tools.html" class="footer-link">Keyword Checker</a>
+            <a href="tools.html" class="footer-link">Subject Line Tester</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Company</div>
+            <a href="#" class="footer-link">About</a>
+            <a href="resources.html" class="footer-link">Resources</a>
+            <a href="#" class="footer-link">Contact</a>
+            <div class="footer-col-title" style="margin-top: 16px">Legal</div>
+            <a href="#" class="footer-link">Privacy Policy</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span class="footer-copy"
+            >© 2025 nYouMarket — LookOnline's Team.</span
+          >
+          <span class="footer-disclosure"
+            >Affiliate disclosure: We earn commissions from some links.</span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+      function setChapter(num, el) {
+        document
+          .querySelectorAll(".guide-nav-item")
+          .forEach((i) => i.classList.remove("active"));
+        el.classList.add("active");
+        const pct = Math.round((num / 7) * 100);
+        document.getElementById("guide-progress-fill").style.width = pct + "%";
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Marketing Tools — nYouMarket</title>
+  <meta name="description" content="10+ free AI-powered marketing calculators, checkers, and generators. No signup required.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/mega.css">
+  <style>
+    /* Tool detail inline styles */
+    .tool-detail-section {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 var(--space-6) 80px;
+    }
+    .tool-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 32px;
+      margin-top: 12px;
+      flex-wrap: wrap;
+    }
+    .tool-tab {
+      padding: 8px 18px;
+      border-radius: var(--r-full);
+      border: 1.5px solid var(--paper-3);
+      background: var(--paper);
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+      color: var(--ink-4);
+    }
+    .tool-tab.active, .tool-tab:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .tool-panel { display: none; }
+    .tool-panel.active { display: block; }
+
+    .tool-wrap {
+      background: var(--paper-2);
+      border: 1.5px solid var(--paper-3);
+      border-radius: var(--r-lg);
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+    .tool-title-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .tool-title-icon {
+      width: 48px; height: 48px;
+      border-radius: var(--r-md);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .tool-title { font-family: var(--font-serif); font-size: 22px; font-style: italic; color: var(--ink); }
+    .tool-subtitle { font-size: 13px; color: var(--ink-4); margin-top: 2px; }
+
+    .tool-form { background: var(--paper); border-radius: var(--r-md); border: 1px solid var(--paper-3); overflow: hidden; }
+    .tool-form-bar { background: var(--ink-2); padding: 10px 16px; display: flex; align-items: center; gap: 8px; }
+    .tool-form-bar-dots { display: flex; gap: 5px; }
+    .tool-form-bar-dots span { width: 8px; height: 8px; border-radius: 50%; }
+    .tool-form-bar-dots span:nth-child(1) { background: #ff5f57; }
+    .tool-form-bar-dots span:nth-child(2) { background: #ffbd2e; }
+    .tool-form-bar-dots span:nth-child(3) { background: #28c940; }
+    .tool-form-bar-url { font-family: var(--font-mono); font-size: 11px; color: rgba(255,255,255,0.3); margin-left: 8px; }
+    .tool-form-inner { padding: 24px; }
+    .field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .field { }
+    .field label { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-5); margin-bottom: 6px; }
+    .field input, .field select {
+      width: 100%; padding: 10px 12px;
+      border-radius: var(--r);
+      border: 1.5px solid var(--paper-3);
+      font-family: var(--font-body); font-size: 13.5px;
+      background: var(--paper); color: var(--ink); outline: none;
+    }
+    .field input:focus, .field select:focus { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-3); }
+    .result-panel {
+      display: none;
+      margin-top: 16px;
+      background: var(--primary-3);
+      border: 1.5px solid rgba(0,56,255,0.15);
+      border-radius: var(--r-md);
+      padding: 20px;
+    }
+    .result-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .result-item .r-val {
+      font-family: var(--font-serif);
+      font-size: 30px; font-style: italic;
+      color: var(--primary); font-weight: 400;
+    }
+    .result-item .r-label { font-size: 11.5px; color: var(--ink-5); margin-top: 4px; font-weight: 600; }
+    .slt-panel {
+      display: none;
+      margin-top: 16px;
+      background: var(--paper-2);
+      border: 1.5px solid var(--paper-3);
+      border-radius: var(--r-md);
+      padding: 20px;
+    }
+    .slt-score-row { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+    .slt-score-num { font-family: var(--font-serif); font-size: 48px; font-style: italic; color: var(--primary); }
+    .slt-score-label { font-size: 13px; font-weight: 600; color: var(--ink-3); }
+    .slt-details { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size: 13px; color: var(--ink-3); }
+    .slt-detail { padding: 10px 14px; background: var(--paper); border-radius: var(--r); border: 1px solid var(--paper-3); }
+    .slt-detail strong { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--ink-5); margin-bottom: 3px; }
+    @media (max-width: 640px) {
+      .field-grid { grid-template-columns: 1fr; }
+      .result-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">n<span>You</span>Market<span class="logo-sub">AI Marketing Platform</span></a>
+      <div class="nav-links">
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="guide.html" class="nav-link">Guides</a>
+        <a href="tools.html" class="nav-link active">Tools</a>
+        <a href="category.html" class="nav-link">Categories</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+      </div>
+      <div class="nav-right">
+        <a href="#" class="btn btn-outline btn-sm nav-sign-in">Sign in</a>
+        <a href="index.html#newsletter" class="btn btn-primary btn-sm">Free Newsletter</a>
+        <button class="nav-toggle" id="nav-toggle"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="blog.html" class="nav-mobile-link">Blog</a>
+    <a href="tools.html" class="nav-mobile-link">Tools</a>
+    <a href="category.html" class="nav-mobile-link">Categories</a>
+    <div class="nav-mobile-actions">
+      <a href="#" class="btn btn-outline btn-sm" style="flex:1;justify-content:center">Sign in</a>
+      <a href="index.html#newsletter" class="btn btn-primary btn-sm" style="flex:1;justify-content:center">Newsletter</a>
+    </div>
+  </div>
+
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="section-eyebrow">Zero friction · No login required</div>
+      <h1>Free Marketing Tools</h1>
+      <p>10+ free calculators, checkers, and generators to help you plan, measure, and optimise your AI marketing. No signup required.</p>
+    </div>
+  </div>
+
+  <!-- Tool directory cards -->
+  <div class="tools-page-wrap">
+    <div class="section-eyebrow" style="margin-bottom:8px">All tools</div>
+    <div class="tools-grid" data-reveal>
+      <a href="#roi-tool" class="card tool-card">
+        <div class="tool-header">
+          <div class="tool-icon" style="background:#e6ecff">🧮</div>
+          <div>
+            <div class="tool-name">Marketing ROI Calculator</div>
+            <div class="tool-type">Calculator</div>
+          </div>
+        </div>
+        <div class="tool-desc">Calculate your return on investment for any campaign in seconds. See ROI %, net profit, and cost-per-dollar-earned.</div>
+        <div class="tool-footer">
+          <div class="tool-usage">Used 14,200 times</div>
+          <div class="tool-cta">Try free →</div>
+        </div>
+      </a>
+      <a href="#slt-tool" class="card tool-card">
+        <div class="tool-header">
+          <div class="tool-icon" style="background:#fff0ed">📧</div>
+          <div>
+            <div class="tool-name">Email Subject Line Tester</div>
+            <div class="tool-type">Email Tool</div>
+          </div>
+        </div>
+        <div class="tool-desc">Score your email subject lines for open rate potential. Analyses length, sentiment, power words, and spam triggers.</div>
+        <div class="tool-footer">
+          <div class="tool-usage">Used 7,400 times</div>
+          <div class="tool-cta">Try free →</div>
+        </div>
+      </a>
+      <a href="#" class="card tool-card">
+        <div class="tool-header">
+          <div class="tool-icon" style="background:#e3f5ee">🔑</div>
+          <div>
+            <div class="tool-name">Keyword Difficulty Checker</div>
+            <div class="tool-type">SEO Tool</div>
+          </div>
+        </div>
+        <div class="tool-desc">Estimate keyword difficulty and search intent for any query. Get content recommendations based on SERP analysis.</div>
+        <div class="tool-footer">
+          <div class="tool-usage">Used 9,800 times</div>
+          <div class="tool-cta">Try free →</div>
+        </div>
+      </a>
+      <a href="#" class="card tool-card">
+        <div class="tool-header">
+          <div class="tool-icon" style="background:#fff4e5">🧪</div>
+          <div>
+            <div class="tool-name">A/B Test Calculator</div>
+            <div class="tool-type">Statistics Tool</div>
+          </div>
+        </div>
+        <div class="tool-desc">Determine statistical significance for your split tests. Know if your result is reliable before declaring a winner.</div>
+        <div class="tool-footer">
+          <div class="tool-usage">Used 5,200 times</div>
+          <div class="tool-cta">Try free →</div>
+        </div>
+      </a>
+      <a href="#" class="card tool-card">
+        <div class="tool-header">
+          <div class="tool-icon" style="background:#f3e8ff">📱</div>
+          <div>
+            <div class="tool-name">Social Posting Planner</div>
+            <div class="tool-type">Planning Tool</div>
+          </div>
+        </div>
+        <div class="tool-desc">Generate a weekly posting plan for any platform. Get an optimised schedule with content prompts for your audience timezone.</div>
+        <div class="tool-footer">
+          <div class="tool-usage">Used 4,100 times</div>
+          <div class="tool-cta">Try free →</div>
+        </div>
+      </a>
+      <a href="#" class="card tool-card">
+        <div class="tool-header">
+          <div class="tool-icon" style="background:#e0f7f0">📊</div>
+          <div>
+            <div class="tool-name">Ad Budget Planner</div>
+            <div class="tool-type">Paid Ads Tool</div>
+          </div>
+        </div>
+        <div class="tool-desc">Allocate your advertising budget across channels. Get a recommended channel mix with expected results per platform.</div>
+        <div class="tool-footer">
+          <div class="tool-usage">Used 3,600 times</div>
+          <div class="tool-cta">Try free →</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="divider" style="margin:0 0 48px"></div>
+
+    <!-- ROI CALCULATOR (live) -->
+    <div class="tool-wrap" id="roi-tool" data-reveal>
+      <div class="tool-title-row">
+        <div class="tool-title-icon" style="background:#e6ecff">🧮</div>
+        <div>
+          <div class="tool-title">Marketing ROI Calculator</div>
+          <div class="tool-subtitle">Free · No login · Instant results</div>
+        </div>
+      </div>
+      <div class="tool-form">
+        <div class="tool-form-bar">
+          <div class="tool-form-bar-dots"><span></span><span></span><span></span></div>
+          <span class="tool-form-bar-url">nyoumarket.com/tools/roi-calculator</span>
+        </div>
+        <div class="tool-form-inner" id="roi-form">
+          <div class="field-grid">
+            <div class="field">
+              <label for="roi-spend">Total Campaign Spend ($)</label>
+              <input type="number" id="roi-spend" placeholder="e.g. 5,000" min="0">
+            </div>
+            <div class="field">
+              <label for="roi-revenue">Revenue Generated ($)</label>
+              <input type="number" id="roi-revenue" placeholder="e.g. 18,000" min="0">
+            </div>
+            <div class="field">
+              <label for="roi-duration">Campaign Duration</label>
+              <select id="roi-duration">
+                <option>1 month</option>
+                <option>3 months</option>
+                <option>6 months</option>
+                <option>12 months</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="roi-channel">Channel</label>
+              <select id="roi-channel">
+                <option>Google Ads</option>
+                <option>Email Marketing</option>
+                <option>SEO / Organic</option>
+                <option>Social Media Ads</option>
+                <option>Content Marketing</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-lg" id="roi-calc-btn" style="width:100%;justify-content:center">Calculate ROI →</button>
+          <div class="result-panel" id="roi-results">
+            <div class="result-grid">
+              <div class="result-item"><div class="r-val" id="r-roi">—</div><div class="r-label">Marketing ROI</div></div>
+              <div class="result-item"><div class="r-val" id="r-net">—</div><div class="r-label">Net Profit</div></div>
+              <div class="result-item"><div class="r-val" id="r-cpp">—</div><div class="r-label">Cost per $1 Revenue</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EMAIL SUBJECT LINE TESTER (live) -->
+    <div class="tool-wrap" id="slt-tool" data-reveal>
+      <div class="tool-title-row">
+        <div class="tool-title-icon" style="background:#fff0ed">📧</div>
+        <div>
+          <div class="tool-title">Email Subject Line Tester</div>
+          <div class="tool-subtitle">Free · No login · Instant analysis</div>
+        </div>
+      </div>
+      <div class="tool-form">
+        <div class="tool-form-bar">
+          <div class="tool-form-bar-dots"><span></span><span></span><span></span></div>
+          <span class="tool-form-bar-url">nyoumarket.com/tools/subject-line-tester</span>
+        </div>
+        <div class="tool-form-inner">
+          <div class="field" style="margin-bottom:16px">
+            <label for="slt-input">Your email subject line</label>
+            <input type="text" id="slt-input" placeholder="e.g. You're leaving money on the table (here's how to fix it)">
+          </div>
+          <button class="btn btn-primary btn-lg" id="slt-btn" style="width:100%;justify-content:center">Analyse Subject Line →</button>
+          <div class="slt-panel" id="slt-results">
+            <div class="slt-score-row">
+              <div class="slt-score-num" id="slt-score">—</div>
+              <div>
+                <div class="slt-score-label" id="slt-grade">—</div>
+                <div style="font-size:12px;color:var(--ink-5);margin-top:3px">Score out of 100</div>
+              </div>
+            </div>
+            <div class="slt-details">
+              <div class="slt-detail"><strong>Length</strong><span id="slt-length">—</span></div>
+              <div class="slt-detail"><strong>Tip</strong><span>Keep 30–50 chars for best open rates</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-name">n<span>You</span>Market</div>
+          <div class="footer-brand-tag">"The new market starts with you."</div>
+          <p class="footer-brand-desc">Free tools, actionable guides, honest reviews — for entrepreneurs who want to grow smarter.</p>
+          <div class="footer-social">
+            <div class="footer-social-btn">𝕏</div>
+            <div class="footer-social-btn">in</div>
+            <div class="footer-social-btn">📧</div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Topics</div>
+          <a href="category.html" class="footer-link">SEO & Search</a>
+          <a href="category.html" class="footer-link">AI for Marketers</a>
+          <a href="category.html" class="footer-link">Email Marketing</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Free Tools</div>
+          <a href="#roi-tool" class="footer-link">ROI Calculator</a>
+          <a href="#slt-tool" class="footer-link">Subject Line Tester</a>
+          <a href="tools.html" class="footer-link">All Tools →</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Company</div>
+          <a href="#" class="footer-link">About</a>
+          <a href="#" class="footer-link">Write for Us</a>
+          <a href="#" class="footer-link">Contact</a>
+          <div class="footer-col-title" style="margin-top:16px">Legal</div>
+          <a href="#" class="footer-link">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 nYouMarket — LookOnline's Team.</span>
+        <span class="footer-disclosure">Affiliate disclosure: We earn commissions from some links. This never affects our recommendations.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

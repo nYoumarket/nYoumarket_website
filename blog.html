@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog — nYouMarket | AI Marketing Guides</title>
+    <meta
+      name="description"
+      content="Practitioner-written guides, AI tool reviews, case studies, and deep-dives. Updated weekly. No fluff."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/mega.css" />
+    <!-- JSON-LD: CollectionPage + BreadcrumbList -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://nyoumarket.com/blog.html#webpage",
+            "url": "https://nyoumarket.com/blog.html",
+            "name": "Blog — nYouMarket | AI Marketing Guides",
+            "description": "Practitioner-written guides, AI tool reviews, case studies, and deep-dives. Updated weekly. No fluff.",
+            "inLanguage": "en",
+            "isPartOf": { "@id": "https://nyoumarket.com/#website" },
+            "about": { "@type": "Thing", "name": "Digital Marketing" },
+            "publisher": {
+              "@type": "Organization",
+              "name": "nYouMarket",
+              "url": "https://nyoumarket.com"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://nyoumarket.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://nyoumarket.com/blog.html"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <nav class="site-nav" id="site-nav">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo"
+          >n<span>You</span>Market<span class="logo-sub"
+            >AI Marketing Platform</span
+          ></a
+        >
+        <div class="nav-links">
+          <a href="blog.html" class="nav-link active">Blog</a>
+          <a href="guide.html" class="nav-link">Guides</a>
+          <a href="tools.html" class="nav-link">Tools</a>
+          <a href="category.html" class="nav-link">Categories</a>
+          <a href="resources.html" class="nav-link">Resources</a>
+        </div>
+        <div class="nav-right">
+          <a href="#" class="btn btn-outline btn-sm nav-sign-in">Sign in</a>
+          <a href="#newsletter" class="btn btn-primary btn-sm"
+            >Free Newsletter</a
+          >
+          <button class="nav-toggle" id="nav-toggle">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-mobile" id="nav-mobile">
+      <a href="blog.html" class="nav-mobile-link">Blog</a>
+      <a href="tools.html" class="nav-mobile-link">Tools</a>
+      <a href="category.html" class="nav-mobile-link">Categories</a>
+      <div class="nav-mobile-actions">
+        <a
+          href="#"
+          class="btn btn-outline btn-sm"
+          style="flex: 1; justify-content: center"
+          >Sign in</a
+        >
+        <a
+          href="index.html#newsletter"
+          class="btn btn-primary btn-sm"
+          style="flex: 1; justify-content: center"
+          >Newsletter</a
+        >
+      </div>
+    </div>
+
+    <!-- Page Hero -->
+    <div class="page-hero">
+      <div class="page-hero-inner">
+        <div class="section-eyebrow">200+ articles</div>
+        <h1>The AI Marketing Blog</h1>
+        <p>
+          Practitioner-written guides, tool reviews, case studies, and
+          deep-dives. Updated weekly. No fluff.
+        </p>
+        <div class="search-input-wrap">
+          <span class="search-ico">🔍</span>
+          <input
+            class="input"
+            placeholder="Search 200+ articles…"
+            aria-label="Search articles"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- Blog Layout -->
+    <div class="blog-layout">
+      <main class="blog-main">
+        <!-- Filter tabs -->
+        <div class="blog-filter-bar">
+          <div class="filter-group">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">SEO</button>
+            <button class="filter-btn">Content</button>
+            <button class="filter-btn">Email</button>
+            <button class="filter-btn">Paid Ads</button>
+            <button class="filter-btn">Social</button>
+            <button class="filter-btn">Analytics</button>
+            <button class="filter-btn">AI Tools</button>
+            <button class="filter-btn">CRO</button>
+          </div>
+        </div>
+
+        <!-- Featured post -->
+        <a href="article.html" class="featured-post">
+          <div class="feat-thumb">
+            <div class="feat-thumb-bg"></div>
+            <span style="position: relative; font-size: 52px">🤖</span>
+          </div>
+          <div class="feat-body">
+            <div class="feat-eyebrow">⭐ Editor's Pick · AI Marketing</div>
+            <div class="feat-title">
+              The Complete AI Marketing Guide for Entrepreneurs (2025 Edition)
+            </div>
+            <div class="feat-excerpt">
+              Everything you need to start using AI in your marketing — from
+              understanding the key tools to building your first AI-powered
+              growth system. Updated with the latest models, use cases, and
+              real-world results.
+            </div>
+            <div class="feat-meta">
+              <span>📅 March 2025</span>
+              <span>⏱ 22 min read</span>
+              <span>👤 Arjun Mehta</span>
+            </div>
+            <div style="margin-top: 16px">
+              <span class="btn btn-primary btn-sm">Read article →</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Article grid 2-col -->
+        <div id="blog-articles-wrap">
+          <!-- Page 1 -->
+          <div class="blog-page" data-page="1">
+            <div class="article-grid-2">
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #e6ecff">🔍</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-primary">SEO</span>
+                  </div>
+                  <div class="article-title">
+                    How to Do Keyword Research: Step-by-Step 2025
+                  </div>
+                  <div class="article-meta">
+                    <span>14 min</span><span class="meta-dot"></span
+                    ><span>Beginner</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #fdeaea">🔧</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-red">Technical SEO</span>
+                  </div>
+                  <div class="article-title">
+                    Technical SEO Checklist: 47 Things to Fix Today
+                  </div>
+                  <div class="article-meta">
+                    <span>18 min</span><span class="meta-dot"></span
+                    ><span>Advanced</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #fff4e5">💰</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-amber">Paid Ads</span>
+                  </div>
+                  <div class="article-title">
+                    Google Ads for Small Business: The 2025 Guide
+                  </div>
+                  <div class="article-meta">
+                    <span>11 min</span><span class="meta-dot"></span
+                    ><span>Beginner</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #f3e8ff">🤖</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span
+                      class="badge"
+                      style="background: #f3e8ff; color: #7c3aed"
+                      >AI Tools</span
+                    >
+                  </div>
+                  <div class="article-title">
+                    Best AI Tools for Marketing in 2025
+                  </div>
+                  <div class="article-meta">
+                    <span>8 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+              <a href="comparison.html" class="card article-card">
+                <div class="article-thumb" style="background: #e3f5ee">📊</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-green">Comparison</span>
+                  </div>
+                  <div class="article-title">
+                    Semrush vs Ahrefs: Full Comparison 2025
+                  </div>
+                  <div class="article-meta">
+                    <span>14 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #fff0ed">📧</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span
+                      class="badge"
+                      style="background: #fff0ed; color: var(--accent)"
+                      >Email</span
+                    >
+                  </div>
+                  <div class="article-title">
+                    How to Build an Email List from Zero to 10,000
+                  </div>
+                  <div class="article-meta">
+                    <span>9 min</span><span class="meta-dot"></span
+                    ><span>Beginner</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Page 2 -->
+          <div class="blog-page" data-page="2" style="display: none">
+            <div class="article-grid-2">
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #e6ecff">📈</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-primary">SEO</span>
+                  </div>
+                  <div class="article-title">
+                    On-Page SEO: The Complete 2025 Optimisation Guide
+                  </div>
+                  <div class="article-meta">
+                    <span>16 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #fff4e5">📣</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-amber">Social</span>
+                  </div>
+                  <div class="article-title">
+                    Instagram Growth Strategy: 10k Followers in 90 Days
+                  </div>
+                  <div class="article-meta">
+                    <span>12 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #f3e8ff">🤖</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span
+                      class="badge"
+                      style="background: #f3e8ff; color: #7c3aed"
+                      >AI Tools</span
+                    >
+                  </div>
+                  <div class="article-title">
+                    ChatGPT for SEO: 20 Best Prompts That Actually Work
+                  </div>
+                  <div class="article-meta">
+                    <span>9 min</span><span class="meta-dot"></span
+                    ><span>Beginner</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #fff0ed">📧</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span
+                      class="badge"
+                      style="background: #fff0ed; color: var(--accent)"
+                      >Email</span
+                    >
+                  </div>
+                  <div class="article-title">
+                    Best Email Marketing Tools Compared (2025)
+                  </div>
+                  <div class="article-meta">
+                    <span>15 min</span><span class="meta-dot"></span
+                    ><span>All levels</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #e3f5ee">🎯</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-green">CRO</span>
+                  </div>
+                  <div class="article-title">
+                    Landing Page Optimisation: 15 Tests to Run Right Now
+                  </div>
+                  <div class="article-meta">
+                    <span>11 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #fdeaea">🔗</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-red">SEO</span>
+                  </div>
+                  <div class="article-title">
+                    Link Building 101: How to Earn Your First 100 Backlinks
+                  </div>
+                  <div class="article-meta">
+                    <span>12 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Page 3 -->
+          <div class="blog-page" data-page="3" style="display: none">
+            <div class="article-grid-2">
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #e6ecff">📊</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-primary">Analytics</span>
+                  </div>
+                  <div class="article-title">
+                    GA4 Setup Guide: Track Everything That Matters
+                  </div>
+                  <div class="article-meta">
+                    <span>13 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #fff4e5">💰</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-amber">Paid Ads</span>
+                  </div>
+                  <div class="article-title">
+                    Facebook Ads in 2025: What's Still Working
+                  </div>
+                  <div class="article-meta">
+                    <span>10 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #e6ecff">✍️</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-primary">Content</span>
+                  </div>
+                  <div class="article-title">
+                    Content Marketing Funnel: Map Content to Every Stage
+                  </div>
+                  <div class="article-meta">
+                    <span>14 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #f3e8ff">🤖</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span
+                      class="badge"
+                      style="background: #f3e8ff; color: #7c3aed"
+                      >AI Tools</span
+                    >
+                  </div>
+                  <div class="article-title">
+                    AI Writing Tools: Honest Reviews of the Top 7
+                  </div>
+                  <div class="article-meta">
+                    <span>16 min</span><span class="meta-dot"></span
+                    ><span>All levels</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #e3f5ee">📍</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-green">SEO</span>
+                  </div>
+                  <div class="article-title">
+                    Local SEO for Small Businesses: The 2025 Playbook
+                  </div>
+                  <div class="article-meta">
+                    <span>11 min</span><span class="meta-dot"></span
+                    ><span>Beginner</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #fff0ed">📧</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span
+                      class="badge"
+                      style="background: #fff0ed; color: var(--accent)"
+                      >Email</span
+                    >
+                  </div>
+                  <div class="article-title">
+                    Cold Email Outreach: Templates with 50%+ Open Rates
+                  </div>
+                  <div class="article-meta">
+                    <span>8 min</span><span class="meta-dot"></span
+                    ><span>All levels</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Page 4 -->
+          <div class="blog-page" data-page="4" style="display: none">
+            <div class="article-grid-2">
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #fdeaea">🛒</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-red">CRO</span>
+                  </div>
+                  <div class="article-title">
+                    E-Commerce CRO: 12 Changes That Increased Revenue 38%
+                  </div>
+                  <div class="article-meta">
+                    <span>13 min</span><span class="meta-dot"></span
+                    ><span>Advanced</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #e6ecff">🔍</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-primary">SEO</span>
+                  </div>
+                  <div class="article-title">
+                    E-E-A-T: What It Is and How to Demonstrate It to Google
+                  </div>
+                  <div class="article-meta">
+                    <span>10 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #fff4e5">🎯</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-amber">Paid Ads</span>
+                  </div>
+                  <div class="article-title">
+                    LinkedIn Ads for B2B: Strategy, Targeting &amp; Budgets
+                  </div>
+                  <div class="article-meta">
+                    <span>12 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #e3f5ee">📝</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-green">Content</span>
+                  </div>
+                  <div class="article-title">
+                    How to Write a Blog Post That Ranks: The 2025 Formula
+                  </div>
+                  <div class="article-meta">
+                    <span>15 min</span><span class="meta-dot"></span
+                    ><span>Beginner</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #f3e8ff">🤖</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span
+                      class="badge"
+                      style="background: #f3e8ff; color: #7c3aed"
+                      >AI Tools</span
+                    >
+                  </div>
+                  <div class="article-title">
+                    Perplexity vs ChatGPT for Marketing Research
+                  </div>
+                  <div class="article-meta">
+                    <span>9 min</span><span class="meta-dot"></span
+                    ><span>All levels</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #fff0ed">📈</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span
+                      class="badge"
+                      style="background: #fff0ed; color: var(--accent)"
+                      >Analytics</span
+                    >
+                  </div>
+                  <div class="article-title">
+                    Marketing Attribution Models Explained Simply
+                  </div>
+                  <div class="article-meta">
+                    <span>11 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Page 5 -->
+          <div class="blog-page" data-page="5" style="display: none">
+            <div class="article-grid-2">
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #e6ecff">🌐</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-primary">SEO</span>
+                  </div>
+                  <div class="article-title">
+                    International SEO: How to Rank in Multiple Countries
+                  </div>
+                  <div class="article-meta">
+                    <span>17 min</span><span class="meta-dot"></span
+                    ><span>Advanced</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #e3f5ee">🎁</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-green">Growth</span>
+                  </div>
+                  <div class="article-title">
+                    Referral Marketing: Build a System That Grows Itself
+                  </div>
+                  <div class="article-meta">
+                    <span>10 min</span><span class="meta-dot"></span
+                    ><span>Intermediate</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #fff4e5">📱</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-amber">Social</span>
+                  </div>
+                  <div class="article-title">
+                    TikTok Marketing for Brands: Organic Growth Playbook
+                  </div>
+                  <div class="article-meta">
+                    <span>12 min</span><span class="meta-dot"></span
+                    ><span>Beginner</span>
+                  </div>
+                </div>
+              </a>
+              <a href="comparison.html" class="card article-card">
+                <div class="article-thumb" style="background: #fdeaea">⚖️</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-red">Comparison</span>
+                  </div>
+                  <div class="article-title">
+                    Mailchimp vs Klaviyo vs ConvertKit: 2025 Compared
+                  </div>
+                  <div class="article-meta">
+                    <span>14 min</span><span class="meta-dot"></span
+                    ><span>All levels</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #f3e8ff">🤖</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span
+                      class="badge"
+                      style="background: #f3e8ff; color: #7c3aed"
+                      >AI Tools</span
+                    >
+                  </div>
+                  <div class="article-title">
+                    Claude vs GPT-4 for Marketing: Which is Better?
+                  </div>
+                  <div class="article-meta">
+                    <span>8 min</span><span class="meta-dot"></span
+                    ><span>All levels</span>
+                  </div>
+                </div>
+              </a>
+              <a href="article.html" class="card article-card">
+                <div class="article-thumb" style="background: #e6ecff">🔄</div>
+                <div class="article-body">
+                  <div class="article-tag">
+                    <span class="badge badge-primary">Content</span>
+                  </div>
+                  <div class="article-title">
+                    Content Repurposing: 1 Article → 12 Pieces of Content
+                  </div>
+                  <div class="article-meta">
+                    <span>7 min</span><span class="meta-dot"></span
+                    ><span>Beginner</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- /blog-articles-wrap -->
+
+        <!-- Pagination -->
+        <nav
+          class="blog-pagination"
+          id="blog-pagination"
+          aria-label="Blog pagination"
+        >
+          <button
+            class="pg-btn pg-prev"
+            id="pg-prev"
+            disabled
+            aria-label="Previous page"
+          >
+            ← Prev
+          </button>
+          <div class="pg-numbers" id="pg-numbers">
+            <button class="pg-num active" data-page="1">1</button>
+            <button class="pg-num" data-page="2">2</button>
+            <button class="pg-num" data-page="3">3</button>
+            <button class="pg-num" data-page="4">4</button>
+            <button class="pg-num" data-page="5">5</button>
+          </div>
+          <button class="pg-btn pg-next" id="pg-next" aria-label="Next page">
+            Next →
+          </button>
+        </nav>
+
+        <style>
+          .blog-pagination {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 36px;
+            padding-top: 28px;
+            border-top: 1px solid var(--paper-3);
+          }
+          .pg-numbers {
+            display: flex;
+            gap: 4px;
+          }
+          .pg-num {
+            width: 36px;
+            height: 36px;
+            border-radius: var(--r);
+            border: 1.5px solid var(--paper-3);
+            background: transparent;
+            font-family: var(--font-display);
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--ink-4);
+            cursor: pointer;
+            transition: all 0.15s;
+          }
+          .pg-num:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+          }
+          .pg-num.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: #fff;
+          }
+          .pg-btn {
+            padding: 8px 16px;
+            border-radius: var(--r);
+            border: 1.5px solid var(--paper-3);
+            background: transparent;
+            font-family: var(--font-display);
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--ink-3);
+            cursor: pointer;
+            transition: all 0.15s;
+          }
+          .pg-btn:hover:not(:disabled) {
+            border-color: var(--primary);
+            color: var(--primary);
+          }
+          .pg-btn:disabled {
+            opacity: 0.35;
+            cursor: not-allowed;
+          }
+        </style>
+
+        <script>
+          (function () {
+            var currentPage = 1;
+            var totalPages = 5;
+
+            function goToPage(page) {
+              if (page < 1 || page > totalPages) return;
+              document.querySelectorAll(".blog-page").forEach(function (el) {
+                el.style.display =
+                  el.dataset.page === String(page) ? "block" : "none";
+              });
+              document.querySelectorAll(".pg-num").forEach(function (btn) {
+                btn.classList.toggle(
+                  "active",
+                  parseInt(btn.dataset.page, 10) === page,
+                );
+              });
+              document.getElementById("pg-prev").disabled = page === 1;
+              document.getElementById("pg-next").disabled = page === totalPages;
+              currentPage = page;
+              document
+                .getElementById("blog-articles-wrap")
+                .scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+
+            document.querySelectorAll(".pg-num").forEach(function (btn) {
+              btn.addEventListener("click", function () {
+                goToPage(parseInt(this.dataset.page, 10));
+              });
+            });
+            document
+              .getElementById("pg-prev")
+              .addEventListener("click", function () {
+                goToPage(currentPage - 1);
+              });
+            document
+              .getElementById("pg-next")
+              .addEventListener("click", function () {
+                goToPage(currentPage + 1);
+              });
+          })();
+        </script>
+      </main>
+
+      <!-- Sidebar -->
+      <aside class="blog-sidebar">
+        <div class="sidebar-widget">
+          <div class="sw-title">Newsletter</div>
+          <div class="sw-nl-box nl-form-wrap">
+            <div class="sw-nl-title">Weekly AI marketing intel</div>
+            <div class="sw-nl-sub">
+              Join 50,000+ marketers. One email, every Tuesday. Free forever.
+            </div>
+            <input
+              class="sw-input"
+              type="email"
+              placeholder="Your email address"
+            />
+            <button
+              class="btn btn-primary nl-submit"
+              style="width: 100%; justify-content: center; font-size: 12px"
+            >
+              Subscribe free →
+            </button>
+          </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <div class="sw-title">Most Popular</div>
+          <div class="popular-post">
+            <div class="pp-num">01</div>
+            <div class="pp-title">The Best Email Marketing Tools Compared</div>
+          </div>
+          <div class="popular-post">
+            <div class="pp-num">02</div>
+            <div class="pp-title">How to Do Keyword Research Step by Step</div>
+          </div>
+          <div class="popular-post">
+            <div class="pp-num">03</div>
+            <div class="pp-title">Semrush vs Ahrefs: Full Comparison 2025</div>
+          </div>
+          <div class="popular-post">
+            <div class="pp-num">04</div>
+            <div class="pp-title">Google Ads for Beginners</div>
+          </div>
+          <div class="popular-post">
+            <div class="pp-num">05</div>
+            <div class="pp-title">ChatGPT for SEO: 20 Best Prompts</div>
+          </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <div class="tool-promo-box">
+            <div class="tpb-title">🧮 Free ROI Calculator</div>
+            <div class="tpb-sub">
+              Calculate your marketing ROI in 30 seconds. No signup required.
+            </div>
+            <a
+              href="tools.html"
+              class="btn btn-white btn-sm"
+              style="background: #fff; color: var(--ink); margin-top: 0"
+              >Try the tool →</a
+            >
+          </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <div class="sw-title">Browse Categories</div>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <a
+              href="category.html"
+              class="btn btn-outline btn-sm"
+              style="justify-content: space-between"
+              >SEO & Search <span class="badge badge-paper">48</span></a
+            >
+            <a
+              href="category.html"
+              class="btn btn-outline btn-sm"
+              style="justify-content: space-between"
+              >AI for Marketers <span class="badge badge-primary">18</span></a
+            >
+            <a
+              href="category.html"
+              class="btn btn-outline btn-sm"
+              style="justify-content: space-between"
+              >Email Marketing <span class="badge badge-paper">29</span></a
+            >
+            <a
+              href="category.html"
+              class="btn btn-outline btn-sm"
+              style="justify-content: space-between"
+              >Paid Advertising <span class="badge badge-paper">31</span></a
+            >
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="newsletter">
+      <div class="footer-inner">
+        <div class="footer-nl">
+          <div class="footer-nl-left">
+            <div class="footer-nl-title">The new market starts with you.</div>
+            <div class="footer-nl-sub">
+              Join 50,000+ entrepreneurs growing smarter with AI marketing.
+            </div>
+          </div>
+          <div class="footer-nl-form nl-form-wrap">
+            <input
+              class="footer-nl-input"
+              type="email"
+              placeholder="your@email.com"
+            />
+            <button class="btn btn-primary nl-submit">Subscribe →</button>
+          </div>
+        </div>
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-brand-name">n<span>You</span>Market</div>
+            <div class="footer-brand-tag">
+              "The new market starts with you."
+            </div>
+            <p class="footer-brand-desc">
+              The most trusted AI marketing platform for entrepreneurs. Updated
+              weekly.
+            </p>
+            <div class="footer-social">
+              <div class="footer-social-btn">𝕏</div>
+              <div class="footer-social-btn">in</div>
+              <div class="footer-social-btn">📧</div>
+            </div>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Topics</div>
+            <a href="category.html" class="footer-link">SEO & Search</a>
+            <a href="category.html" class="footer-link">AI for Marketers</a>
+            <a href="category.html" class="footer-link">Email Marketing</a>
+            <a href="category.html" class="footer-link">Content Marketing</a>
+            <a href="category.html" class="footer-link">Paid Advertising</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Free Tools</div>
+            <a href="tools.html" class="footer-link">ROI Calculator</a>
+            <a href="tools.html" class="footer-link">Keyword Checker</a>
+            <a href="tools.html" class="footer-link">Email Subject Tester</a>
+            <a href="tools.html" class="footer-link">A/B Test Calculator</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Company</div>
+            <a href="#" class="footer-link">About</a>
+            <a href="#" class="footer-link">Write for Us</a>
+            <a href="#" class="footer-link">Contact</a>
+            <div class="footer-col-title" style="margin-top: 16px">Legal</div>
+            <a href="#" class="footer-link">Privacy Policy</a>
+            <a href="#" class="footer-link">Terms of Service</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span class="footer-copy"
+            >© 2025 nYouMarket — LookOnline's Team.</span
+          >
+          <span class="footer-disclosure"
+            >Affiliate disclosure: We earn commissions from some links. This
+            never affects our editorial independence.</span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

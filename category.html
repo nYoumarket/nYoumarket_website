@@ -1,0 +1,1203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SEO & Search Marketing — nYouMarket</title>
+    <meta
+      name="description"
+      content="48 articles covering technical SEO, on-page optimisation, link building, keyword research, and local SEO. Updated for 2025."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/mega.css" />
+    <!-- JSON-LD: CollectionPage + BreadcrumbList -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://nyoumarket.com/category.html#webpage",
+            "url": "https://nyoumarket.com/category.html",
+            "name": "SEO & Search Marketing — nYouMarket",
+            "description": "48 articles and 6 guides covering technical SEO, on-page optimisation, link building, keyword research, and local SEO. Updated for 2025.",
+            "inLanguage": "en",
+            "isPartOf": { "@id": "https://nyoumarket.com/#website" },
+            "about": { "@type": "Thing", "name": "SEO" },
+            "publisher": {
+              "@type": "Organization",
+              "name": "nYouMarket",
+              "url": "https://nyoumarket.com"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://nyoumarket.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Categories",
+                "item": "https://nyoumarket.com/category.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "SEO & Search",
+                "item": "https://nyoumarket.com/category.html"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <style>
+      .category-hero-stats {
+        display: flex;
+        gap: 20px;
+        margin-top: 16px;
+        flex-wrap: wrap;
+      }
+      .ch-stat {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 12.5px;
+        color: var(--ink-5);
+        font-weight: 500;
+      }
+      .ch-stat-icon {
+        font-size: 14px;
+      }
+
+      /* ── Category tabs (Articles / Guides) ── */
+      .cat-tabs {
+        display: flex;
+        gap: 0;
+        margin: 28px 0 0;
+        border-bottom: 2px solid var(--paper-3);
+      }
+      .cat-tab {
+        padding: 12px 24px;
+        font-family: var(--font-display);
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--ink-5);
+        cursor: pointer;
+        border: none;
+        background: transparent;
+        border-bottom: 2px solid transparent;
+        margin-bottom: -2px;
+        transition: all 0.15s;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .cat-tab:hover {
+        color: var(--ink-2);
+      }
+      .cat-tab.active {
+        color: var(--primary);
+        border-bottom-color: var(--primary);
+      }
+      .cat-tab-count {
+        background: var(--paper-3);
+        color: var(--ink-4);
+        font-size: 10px;
+        font-weight: 700;
+        padding: 2px 7px;
+        border-radius: var(--r-full);
+      }
+      .cat-tab.active .cat-tab-count {
+        background: var(--primary-3);
+        color: var(--primary);
+      }
+
+      /* ── Category guides section ── */
+      .cat-guides-list {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 8px;
+      }
+      .cat-guide-row {
+        display: grid;
+        grid-template-columns: 64px 1fr auto;
+        gap: 18px;
+        align-items: center;
+        border: 1.5px solid var(--paper-3);
+        border-radius: var(--r-md);
+        padding: 18px 22px;
+        background: var(--paper);
+        text-decoration: none;
+        transition:
+          box-shadow 0.15s,
+          border-color 0.15s;
+      }
+      .cat-guide-row:hover {
+        box-shadow: var(--shadow);
+        border-color: rgba(0, 56, 255, 0.22);
+      }
+      .cat-guide-icon {
+        width: 52px;
+        height: 52px;
+        border-radius: var(--r);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 26px;
+        flex-shrink: 0;
+      }
+      .cat-guide-title {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--ink);
+        line-height: 1.35;
+        margin-bottom: 5px;
+      }
+      .cat-guide-meta {
+        font-size: 12px;
+        color: var(--ink-5);
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .cat-guide-cta {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--primary);
+        white-space: nowrap;
+      }
+
+      /* ── Shared pagination ── */
+      .cat-pagination {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 28px;
+        padding-top: 24px;
+        border-top: 1px solid var(--paper-3);
+      }
+      .cpg-numbers {
+        display: flex;
+        gap: 4px;
+      }
+      .cpg-num {
+        width: 34px;
+        height: 34px;
+        border-radius: var(--r);
+        border: 1.5px solid var(--paper-3);
+        background: transparent;
+        font-family: var(--font-display);
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--ink-4);
+        cursor: pointer;
+        transition: all 0.15s;
+      }
+      .cpg-num:hover {
+        border-color: var(--primary);
+        color: var(--primary);
+      }
+      .cpg-num.active {
+        background: var(--primary);
+        border-color: var(--primary);
+        color: #fff;
+      }
+      .cpg-btn {
+        padding: 7px 14px;
+        border-radius: var(--r);
+        border: 1.5px solid var(--paper-3);
+        background: transparent;
+        font-family: var(--font-display);
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--ink-3);
+        cursor: pointer;
+        transition: all 0.15s;
+      }
+      .cpg-btn:hover:not(:disabled) {
+        border-color: var(--primary);
+        color: var(--primary);
+      }
+      .cpg-btn:disabled {
+        opacity: 0.35;
+        cursor: not-allowed;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="site-nav" id="site-nav">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo"
+          >n<span>You</span>Market<span class="logo-sub"
+            >AI Marketing Platform</span
+          ></a
+        >
+        <div class="nav-links">
+          <a href="blog.html" class="nav-link">Blog</a>
+          <a href="guide.html" class="nav-link">Guides</a>
+          <a href="tools.html" class="nav-link">Tools</a>
+          <a href="category.html" class="nav-link active">Categories</a>
+          <a href="resources.html" class="nav-link">Resources</a>
+        </div>
+        <div class="nav-right">
+          <a href="#" class="btn btn-outline btn-sm nav-sign-in">Sign in</a>
+          <a href="index.html#newsletter" class="btn btn-primary btn-sm"
+            >Free Newsletter</a
+          >
+          <button class="nav-toggle" id="nav-toggle">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-mobile" id="nav-mobile">
+      <a href="blog.html" class="nav-mobile-link">Blog</a>
+      <a href="tools.html" class="nav-mobile-link">Tools</a>
+      <a href="category.html" class="nav-mobile-link">Categories</a>
+      <div class="nav-mobile-actions">
+        <a
+          href="#"
+          class="btn btn-outline btn-sm"
+          style="flex: 1; justify-content: center"
+          >Sign in</a
+        >
+        <a
+          href="index.html#newsletter"
+          class="btn btn-primary btn-sm"
+          style="flex: 1; justify-content: center"
+          >Newsletter</a
+        >
+      </div>
+    </div>
+
+    <div class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumb" style="margin-bottom: 12px">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb-sep">›</span>
+          <a href="#">Categories</a>
+          <span class="breadcrumb-sep">›</span>
+          <span>SEO & Search</span>
+        </div>
+        <div class="section-eyebrow">Category</div>
+        <h1>SEO & Search Marketing</h1>
+        <p>
+          48 articles covering technical SEO, on-page optimisation, link
+          building, keyword research, and local SEO. Updated for 2025 with AI
+          search considerations.
+        </p>
+        <div class="category-hero-stats">
+          <div class="ch-stat">
+            <span class="ch-stat-icon">📄</span> 48 articles
+          </div>
+          <div class="ch-stat">
+            <span class="ch-stat-icon">📖</span> 6 guides
+          </div>
+          <div class="ch-stat">
+            <span class="ch-stat-icon">🔧</span> 3 free tools
+          </div>
+          <div class="ch-stat">
+            <span class="ch-stat-icon">📅</span> Last updated March 2025
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="category-page-wrap">
+      <!-- ── Category Tabs: Articles / Guides ── -->
+      <div class="cat-tabs" role="tablist" aria-label="Content type">
+        <button
+          class="cat-tab active"
+          role="tab"
+          aria-selected="true"
+          data-cattab="articles"
+          id="tab-articles"
+        >
+          📄 Articles <span class="cat-tab-count">48</span>
+        </button>
+        <button
+          class="cat-tab"
+          role="tab"
+          aria-selected="false"
+          data-cattab="guides"
+          id="tab-guides"
+        >
+          📖 Guides <span class="cat-tab-count">6</span>
+        </button>
+      </div>
+
+      <!-- ════════════════════════════════════
+         ARTICLES SECTION
+    ════════════════════════════════════ -->
+      <div
+        id="cat-section-articles"
+        role="tabpanel"
+        aria-labelledby="tab-articles"
+      >
+        <!-- Sub-category filters -->
+        <div class="category-filters" style="margin-top: 20px">
+          <div class="filter-group">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Technical SEO</button>
+            <button class="filter-btn">On-Page SEO</button>
+            <button class="filter-btn">Link Building</button>
+            <button class="filter-btn">Keyword Research</button>
+            <button class="filter-btn">Local SEO</button>
+            <button class="filter-btn">AI &amp; SGE</button>
+            <button class="filter-btn">Beginner</button>
+            <button class="filter-btn">Advanced</button>
+          </div>
+        </div>
+
+        <!-- Article list -->
+        <div class="category-list-header">
+          <div class="list-header-cell">Article</div>
+          <div class="list-header-cell">Sub-topic</div>
+          <div class="list-header-cell">Reading Time</div>
+          <div class="list-header-cell">Level</div>
+        </div>
+
+        <div id="cat-articles-wrap">
+          <!-- Articles Page 1 -->
+          <div class="cat-articles-page" data-apage="1">
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    How to Do Keyword Research: Step-by-Step Guide 2025
+                  </div>
+                  <div class="li-sub">SEO · Updated March 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Keyword Research</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">14 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-green">Beginner</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Technical SEO Checklist: 47 Things to Fix Today
+                  </div>
+                  <div class="li-sub">SEO · Updated Jan 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Technical SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">18 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-red">Advanced</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    On-Page SEO: The Complete 2025 Guide
+                  </div>
+                  <div class="li-sub">SEO · Updated Feb 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">On-Page SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">16 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-amber">Intermediate</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Link Building 101: How to Get Your First 100 Backlinks
+                  </div>
+                  <div class="li-sub">SEO · Updated March 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Link Building</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">12 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-amber">Intermediate</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Local SEO Guide for Small Businesses (2025)
+                  </div>
+                  <div class="li-sub">SEO · Updated Feb 2025</div>
+                </div>
+              </div>
+              <div class="list-cell"><div class="li-meta">Local SEO</div></div>
+              <div class="list-cell"><div class="li-meta">11 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-green">Beginner</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    How Google's Core Updates Affect Your Rankings
+                  </div>
+                  <div class="li-sub">SEO · Updated Jan 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Technical SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">9 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-red">Advanced</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    SEO in the Age of AI: How to Rank with SGE
+                  </div>
+                  <div class="li-sub">SEO · Updated March 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">AI &amp; SGE</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">15 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-amber">Intermediate</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    E-E-A-T: What It Is and How to Demonstrate It
+                  </div>
+                  <div class="li-sub">SEO · Updated Feb 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">On-Page SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">10 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-amber">Intermediate</span>
+              </div>
+            </a>
+            <a href="comparison.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Semrush vs Ahrefs: Full Comparison 2025
+                  </div>
+                  <div class="li-sub">SEO Tools · Updated March 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Tool Review</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">14 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-green">All levels</span>
+              </div>
+            </a>
+          </div>
+          <!-- /articles page 1 -->
+
+          <!-- Articles Page 2 -->
+          <div class="cat-articles-page" data-apage="2" style="display: none">
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Schema Markup: The Complete Guide to Structured Data
+                  </div>
+                  <div class="li-sub">SEO · Updated March 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Technical SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">13 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-amber">Intermediate</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Core Web Vitals: How to Pass the 2025 Thresholds
+                  </div>
+                  <div class="li-sub">SEO · Updated Jan 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Technical SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">15 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-red">Advanced</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Internal Linking Strategy: The Guide to Siloing
+                  </div>
+                  <div class="li-sub">SEO · Updated Feb 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">On-Page SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">11 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-amber">Intermediate</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    ChatGPT for SEO: 20 Best Prompts That Actually Work
+                  </div>
+                  <div class="li-sub">SEO · Updated March 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">AI &amp; SGE</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">9 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-green">Beginner</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    How to Optimise Images for SEO in 2025
+                  </div>
+                  <div class="li-sub">SEO · Updated Jan 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Technical SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">7 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-green">Beginner</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Mobile SEO: Why Core Web Vitals Are Critical
+                  </div>
+                  <div class="li-sub">SEO · Updated Feb 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Technical SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">10 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-amber">Intermediate</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Canonical Tags Explained: Prevent Duplicate Content
+                  </div>
+                  <div class="li-sub">SEO · Updated Jan 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Technical SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">8 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-red">Advanced</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Ahrefs Tutorial: How to Use It for Competitor Research
+                  </div>
+                  <div class="li-sub">SEO Tools · Updated March 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Tool Review</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">12 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-green">All levels</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Google Search Console: Complete Beginner's Guide
+                  </div>
+                  <div class="li-sub">SEO · Updated Feb 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Keyword Research</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">14 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-green">Beginner</span>
+              </div>
+            </a>
+          </div>
+          <!-- /articles page 2 -->
+
+          <!-- Articles Page 3 -->
+          <div class="cat-articles-page" data-apage="3" style="display: none">
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    International SEO: Hreflang Tags &amp; Multi-Region Strategy
+                  </div>
+                  <div class="li-sub">SEO · Updated March 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Technical SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">17 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-red">Advanced</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Long-Tail Keywords: The Strategy That Beats Big Brands
+                  </div>
+                  <div class="li-sub">SEO · Updated Feb 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Keyword Research</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">11 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-amber">Intermediate</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    How to Write SEO Title Tags That Get Clicked
+                  </div>
+                  <div class="li-sub">SEO · Updated Jan 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">On-Page SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">8 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-green">Beginner</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Page Speed Optimisation: Cut Your Load Time in Half
+                  </div>
+                  <div class="li-sub">SEO · Updated March 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">Technical SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">14 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-red">Advanced</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Featured Snippets: How to Win Position Zero
+                  </div>
+                  <div class="li-sub">SEO · Updated Feb 2025</div>
+                </div>
+              </div>
+              <div class="list-cell">
+                <div class="li-meta">On-Page SEO</div>
+              </div>
+              <div class="list-cell"><div class="li-meta">9 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-amber">Intermediate</span>
+              </div>
+            </a>
+            <a href="article.html" class="category-list-item">
+              <div class="list-cell">
+                <div>
+                  <div class="li-title">
+                    Google Business Profile Optimisation for Local SEO
+                  </div>
+                  <div class="li-sub">SEO · Updated Jan 2025</div>
+                </div>
+              </div>
+              <div class="list-cell"><div class="li-meta">Local SEO</div></div>
+              <div class="list-cell"><div class="li-meta">10 min</div></div>
+              <div class="list-cell">
+                <span class="badge badge-green">Beginner</span>
+              </div>
+            </a>
+          </div>
+          <!-- /articles page 3 -->
+        </div>
+        <!-- /cat-articles-wrap -->
+
+        <!-- Articles Pagination -->
+        <nav
+          class="cat-pagination"
+          id="cat-art-pagination"
+          aria-label="Articles pagination"
+        >
+          <button class="cpg-btn" id="art-pg-prev" disabled>← Prev</button>
+          <div class="cpg-numbers" id="art-pg-numbers">
+            <button class="cpg-num active" data-apage="1" aria-current="page">
+              1
+            </button>
+            <button class="cpg-num" data-apage="2">2</button>
+            <button class="cpg-num" data-apage="3">3</button>
+          </div>
+          <button class="cpg-btn" id="art-pg-next">Next →</button>
+        </nav>
+
+        <!-- Newsletter CTA inline -->
+        <div
+          style="
+            margin-top: 36px;
+            background: var(--ink);
+            border-radius: var(--r-lg);
+            padding: 32px 36px;
+            display: flex;
+            align-items: center;
+            gap: 36px;
+            flex-wrap: wrap;
+          "
+          data-reveal
+        >
+          <div style="flex: 1; min-width: 200px">
+            <div
+              style="
+                font-family: var(--font-serif);
+                font-size: 18px;
+                font-style: italic;
+                color: #fff;
+                margin-bottom: 6px;
+              "
+            >
+              Want more SEO guides in your inbox?
+            </div>
+            <div style="font-size: 13px; color: rgba(255, 255, 255, 0.45)">
+              Join 50,000+ marketers. Every Tuesday, free.
+            </div>
+          </div>
+          <div
+            class="nl-form-wrap"
+            style="display: flex; gap: 8px; flex-shrink: 0"
+          >
+            <input
+              type="email"
+              placeholder="your@email.com"
+              style="
+                padding: 10px 16px;
+                background: rgba(255, 255, 255, 0.07);
+                border: 1.5px solid rgba(255, 255, 255, 0.12);
+                border-radius: var(--r);
+                color: #fff;
+                font-family: var(--font-body);
+                font-size: 13px;
+                width: 220px;
+                outline: none;
+              "
+            />
+            <button class="btn btn-primary nl-submit">Subscribe →</button>
+          </div>
+        </div>
+      </div>
+      <!-- /cat-section-articles -->
+
+      <!-- ════════════════════════════════════
+         GUIDES SECTION
+    ════════════════════════════════════ -->
+      <div
+        id="cat-section-guides"
+        role="tabpanel"
+        aria-labelledby="tab-guides"
+        style="display: none"
+      >
+        <div
+          style="
+            margin-top: 20px;
+            margin-bottom: 12px;
+            font-size: 13px;
+            color: var(--ink-4);
+            line-height: 1.6;
+          "
+        >
+          6 in-depth, chapter-by-chapter guides covering every aspect of SEO
+          &amp; Search Marketing.
+        </div>
+
+        <div class="cat-guides-list" id="cat-guides-wrap">
+          <!-- Guides page 1 -->
+          <div class="cat-guides-page" data-gpage="1">
+            <a href="seo-guide.html" class="cat-guide-row">
+              <div class="cat-guide-icon" style="background: #e6ecff">🔍</div>
+              <div>
+                <div class="cat-guide-title">
+                  The Complete SEO Guide for 2025
+                </div>
+                <div class="cat-guide-meta">
+                  <span>📖 7 chapters</span><span>⏱ 90 min</span
+                  ><span>✍️ Arjun Mehta</span>
+                  <span class="badge badge-primary" style="margin-left: 2px"
+                    >Most popular</span
+                  >
+                </div>
+              </div>
+              <span class="cat-guide-cta">Read Guide →</span>
+            </a>
+            <a href="article.html" class="cat-guide-row">
+              <div class="cat-guide-icon" style="background: #e6ecff">🤖</div>
+              <div>
+                <div class="cat-guide-title">
+                  AI Search Optimisation: Rank in ChatGPT, Perplexity &amp; SGE
+                </div>
+                <div class="cat-guide-meta">
+                  <span>📖 4 chapters</span><span>⏱ 50 min</span
+                  ><span>✍️ Arjun Mehta</span>
+                  <span class="badge badge-amber" style="margin-left: 2px"
+                    >Hot 🔥</span
+                  >
+                </div>
+              </div>
+              <span class="cat-guide-cta">Read Guide →</span>
+            </a>
+            <a href="article.html" class="cat-guide-row">
+              <div class="cat-guide-icon" style="background: #e6ecff">🔗</div>
+              <div>
+                <div class="cat-guide-title">
+                  Link Building Masterclass: Earn Authority &amp; Trust
+                </div>
+                <div class="cat-guide-meta">
+                  <span>📖 5 chapters</span><span>⏱ 60 min</span
+                  ><span>✍️ Marcus Lee</span>
+                </div>
+              </div>
+              <span class="cat-guide-cta">Read Guide →</span>
+            </a>
+          </div>
+          <!-- /guides page 1 -->
+
+          <!-- Guides page 2 -->
+          <div class="cat-guides-page" data-gpage="2" style="display: none">
+            <a href="article.html" class="cat-guide-row">
+              <div class="cat-guide-icon" style="background: #e6ecff">📍</div>
+              <div>
+                <div class="cat-guide-title">
+                  Local SEO Playbook: Dominate Google Maps &amp; Local Packs
+                </div>
+                <div class="cat-guide-meta">
+                  <span>📖 4 chapters</span><span>⏱ 45 min</span
+                  ><span>✍️ Priya Sharma</span>
+                  <span class="badge badge-green" style="margin-left: 2px"
+                    >New</span
+                  >
+                </div>
+              </div>
+              <span class="cat-guide-cta">Read Guide →</span>
+            </a>
+            <a href="article.html" class="cat-guide-row">
+              <div class="cat-guide-icon" style="background: #fdeaea">🔧</div>
+              <div>
+                <div class="cat-guide-title">
+                  Technical SEO Deep Dive: Site Health, Speed &amp; Crawlability
+                </div>
+                <div class="cat-guide-meta">
+                  <span>📖 6 chapters</span><span>⏱ 75 min</span
+                  ><span>✍️ Arjun Mehta</span>
+                </div>
+              </div>
+              <span class="cat-guide-cta">Read Guide →</span>
+            </a>
+            <a href="article.html" class="cat-guide-row">
+              <div class="cat-guide-icon" style="background: #e3f5ee">✍️</div>
+              <div>
+                <div class="cat-guide-title">
+                  SEO Content Strategy: Write What Ranks &amp; Converts
+                </div>
+                <div class="cat-guide-meta">
+                  <span>📖 5 chapters</span><span>⏱ 65 min</span
+                  ><span>✍️ Priya Sharma</span>
+                </div>
+              </div>
+              <span class="cat-guide-cta">Read Guide →</span>
+            </a>
+          </div>
+          <!-- /guides page 2 -->
+        </div>
+        <!-- /cat-guides-wrap -->
+
+        <!-- Guides Pagination -->
+        <nav
+          class="cat-pagination"
+          id="cat-guide-pagination"
+          aria-label="Guides pagination"
+        >
+          <button class="cpg-btn" id="guide-pg-prev" disabled>← Prev</button>
+          <div class="cpg-numbers" id="guide-pg-numbers">
+            <button class="cpg-num active" data-gpage="1" aria-current="page">
+              1
+            </button>
+            <button class="cpg-num" data-gpage="2">2</button>
+          </div>
+          <button class="cpg-btn" id="guide-pg-next">Next →</button>
+        </nav>
+
+        <div
+          style="
+            margin-top: 32px;
+            padding: 20px 24px;
+            background: var(--primary-3);
+            border: 1.5px solid rgba(0, 56, 255, 0.14);
+            border-radius: var(--r-md);
+          "
+        >
+          <div
+            style="
+              font-size: 13px;
+              font-weight: 700;
+              color: var(--ink);
+              margin-bottom: 6px;
+            "
+          >
+            Looking for all marketing guides?
+          </div>
+          <div
+            style="font-size: 12.5px; color: var(--ink-4); margin-bottom: 12px"
+          >
+            Browse all 8 complete guides across every marketing topic.
+          </div>
+          <a href="guide.html" class="btn btn-primary btn-sm"
+            >View All Guides →</a
+          >
+        </div>
+      </div>
+      <!-- /cat-section-guides -->
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-brand-name">n<span>You</span>Market</div>
+            <div class="footer-brand-tag">
+              "The new market starts with you."
+            </div>
+            <p class="footer-brand-desc">
+              The most trusted AI marketing platform for entrepreneurs.
+            </p>
+            <div class="footer-social">
+              <div class="footer-social-btn">𝕏</div>
+              <div class="footer-social-btn">in</div>
+              <div class="footer-social-btn">📧</div>
+            </div>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">All Categories</div>
+            <a href="category.html" class="footer-link">SEO & Search</a>
+            <a href="category.html" class="footer-link">AI for Marketers</a>
+            <a href="category.html" class="footer-link">Email Marketing</a>
+            <a href="category.html" class="footer-link">Content Marketing</a>
+            <a href="category.html" class="footer-link">Paid Advertising</a>
+            <a href="category.html" class="footer-link">Analytics & Data</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Free Tools</div>
+            <a href="tools.html" class="footer-link">ROI Calculator</a>
+            <a href="tools.html" class="footer-link">Keyword Checker</a>
+            <a href="tools.html" class="footer-link">All Tools →</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Company</div>
+            <a href="#" class="footer-link">About</a>
+            <a href="#" class="footer-link">Write for Us</a>
+            <a href="#" class="footer-link">Contact</a>
+            <div class="footer-col-title" style="margin-top: 16px">Legal</div>
+            <a href="#" class="footer-link">Privacy Policy</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span class="footer-copy"
+            >© 2025 nYouMarket — LookOnline's Team.</span
+          >
+          <span class="footer-disclosure"
+            >Affiliate disclosure: We earn commissions from some links. This
+            never affects our editorial independence.</span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+      // ── Category tabs (Articles / Guides) ──
+      document.querySelectorAll(".cat-tab").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll(".cat-tab").forEach(function (b) {
+            b.classList.remove("active");
+            b.setAttribute("aria-selected", "false");
+          });
+          btn.classList.add("active");
+          btn.setAttribute("aria-selected", "true");
+          var tab = btn.dataset.cattab;
+          document.getElementById("cat-section-articles").style.display =
+            tab === "articles" ? "block" : "none";
+          document.getElementById("cat-section-guides").style.display =
+            tab === "guides" ? "block" : "none";
+        });
+      });
+
+      // ── Articles pagination ──
+      (function () {
+        var cur = 1,
+          total = 3;
+        function goArt(page) {
+          if (page < 1 || page > total) return;
+          document
+            .querySelectorAll(".cat-articles-page")
+            .forEach(function (el) {
+              el.style.display =
+                el.dataset.apage === String(page) ? "block" : "none";
+            });
+          document
+            .querySelectorAll("#art-pg-numbers .cpg-num")
+            .forEach(function (btn) {
+              var active = parseInt(btn.dataset.apage, 10) === page;
+              btn.classList.toggle("active", active);
+              btn.setAttribute("aria-current", active ? "page" : "false");
+            });
+          document.getElementById("art-pg-prev").disabled = page === 1;
+          document.getElementById("art-pg-next").disabled = page === total;
+          cur = page;
+          document
+            .getElementById("cat-articles-wrap")
+            .scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        document
+          .querySelectorAll("#art-pg-numbers .cpg-num")
+          .forEach(function (btn) {
+            btn.addEventListener("click", function () {
+              goArt(parseInt(this.dataset.apage, 10));
+            });
+          });
+        document
+          .getElementById("art-pg-prev")
+          .addEventListener("click", function () {
+            goArt(cur - 1);
+          });
+        document
+          .getElementById("art-pg-next")
+          .addEventListener("click", function () {
+            goArt(cur + 1);
+          });
+      })();
+
+      // ── Guides pagination ──
+      (function () {
+        var cur = 1,
+          total = 2;
+        function goGuide(page) {
+          if (page < 1 || page > total) return;
+          document.querySelectorAll(".cat-guides-page").forEach(function (el) {
+            el.style.display =
+              el.dataset.gpage === String(page) ? "block" : "none";
+          });
+          document
+            .querySelectorAll("#guide-pg-numbers .cpg-num")
+            .forEach(function (btn) {
+              var active = parseInt(btn.dataset.gpage, 10) === page;
+              btn.classList.toggle("active", active);
+              btn.setAttribute("aria-current", active ? "page" : "false");
+            });
+          document.getElementById("guide-pg-prev").disabled = page === 1;
+          document.getElementById("guide-pg-next").disabled = page === total;
+          cur = page;
+          document
+            .getElementById("cat-guides-wrap")
+            .scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        document
+          .querySelectorAll("#guide-pg-numbers .cpg-num")
+          .forEach(function (btn) {
+            btn.addEventListener("click", function () {
+              goGuide(parseInt(this.dataset.gpage, 10));
+            });
+          });
+        document
+          .getElementById("guide-pg-prev")
+          .addEventListener("click", function () {
+            goGuide(cur - 1);
+          });
+        document
+          .getElementById("guide-pg-next")
+          .addEventListener("click", function () {
+            goGuide(cur + 1);
+          });
+      })();
+    </script>
+  </body>
+</html>
